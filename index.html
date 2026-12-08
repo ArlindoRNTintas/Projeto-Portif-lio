@@ -5,6 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Projeto Portifólio</title>
     <link rel="shortcut icon" href="favicon.svg" type="image/svg" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=home,code,school,build,sunny"
+    />
     <link rel="stylesheet" href="style/style.css" />
     <script src="js/script.js"></script>
   </head>
@@ -12,15 +16,148 @@
     <header>
       <nav id="menu">
         <ul>
-          <li><a href="#">home</a></li>
-          <li><a href="#">skills</a></li>
-          <li><a href="#">formação</a></li>
-          <li><a href="#">projetos</a></li>
-          <li><a href="#">tema</a></li>
+          <li>
+            <a href="#ficha" class="link"
+              ><span class="material-symbols-outlined"> home </span></a
+            >
+          </li>
+          <li>
+            <a href="#skills" class="link"
+              ><span class="material-symbols-outlined"> code </span></a
+            >
+          </li>
+          <li>
+            <a href="#formacao" class="link"
+              ><span class="material-symbols-outlined"> school </span></a
+            >
+          </li>
+          <li>
+            <a href="#projetos" class="link"
+              ><span class="material-symbols-outlined"> build </span></a
+            >
+          </li>
+          <li>
+            <a href="#" id="botao-tema"
+              ><span class="material-symbols-outlined"> sunny </span></a
+            >
+          </li>
         </ul>
       </nav>
     </header>
-    <main></main>
-    <footer></footer>
+    <main>
+      <section id="ficha">
+        <img src="imgs/guanabara-perfil.jpg" alt="guarnaniawp" class="foto" />
+        <h1>Seu nome</h1>
+        <p>
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Libero
+          deserunt natus excepturi repudiandae vero veniam a est itaque ut?
+          Mollitia ex ut beatae doloremque consequatur accusantium consectetur
+          deserunt itaque ratione.
+        </p>
+        <div id="social">
+          <a href="#" target="_blank" rel="noopener noreferrer">Linkedin</a
+          ><a href="#" target="_blank" rel="noopener noreferrer">Instagram</a
+          ><a href="#" target="_blank" rel="noopener noreferrer">Facebook</a
+          ><a href="#" target="_blank" rel="noopener noreferrer">Github</a
+          ><a href="#" target="_blank" rel="noopener noreferrer">Site</a>
+        </div>
+      </section>
+      <section id="detalhes">
+        <article id="video">
+          <h2>blabalba</h2>
+          <div id="videocontainer">
+            <iframe
+              width="560"
+              height="315"
+              src="https://www.youtube.com/embed/dQw4w9WgXcQ?si=Ln-xUKXMROTcNa1-"
+              title="YouTube video player"
+              frameborder="0"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </article>
+        <article id="skills">
+          <h2>minhas skills</h2>
+          <div class="skillcontainer">
+            <div class="item">
+              <div class="info">
+                <span class="nome">HTML5</span>
+                <span class="porcent">90%</span>
+              </div>
+              <div class="barra">
+                <div class="progresso" style="width: 90%"></div>
+              </div>
+            </div>
+            <div class="item">
+              <div class="info">
+                <span class="nome">CSS3</span>
+                <span class="porcent">50%</span>
+              </div>
+              <div class="barra">
+                <div class="progresso" style="width: 50%"></div>
+              </div>
+          </div>
+        </article>
+        <article id="formacao">
+          <h2>minha formação</h2>
+          <div id="formacaocontainer">
+            <div class="curso">
+              <p class="periodo">
+                  1u73-1283
+              </p>
+              <h3 class="instituicao">
+                fnuenfiapiojpofkepo
+              </h3>
+              <p class="titulacao">
+                  Lorem ipsum dolor sit, amet consectetur
+              </p>
+            </div>
+                        <div class="curso">
+              <p class="periodo">
+                1u73-1283
+              </p>
+              <h3 class="instituicao">
+                fnuenfia
+              </h3>
+              <p class="titulacao">
+                Lorem ipsum dolor sit, amet consectetur
+              </p>
+            </div>
+          </div>
+        </article>
+        <article id="projetos">
+          <h2>meus projetos</h2>
+          <div class="projetocontainer">
+            <div class="projeto">
+              <img src="imgs/projeto-01-videos.jpg" alt="fjwuofh" class="foto">
+              <p class="periodo">20293</p>
+              <h3 class="titulo">
+                orjiehrioj
+              </h3>
+              <p class="info">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Laudantium quam veritatis eum necessitatibus!</p>
+              <details class="descricao">
+                <summary>
+                  saiba mais...
+                </summary>
+                <p class="info">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat earum voluptates fugit nihil, ab culpa ratione iste. Ut, consequatur inventore ullam dolorum cupiditate possimus nobis, obcaecati nemo officia harum explicabo?</p>
+              </details>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+    <footer>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Id fugiat vel neque suscipit, blanditiis ipsa odit molestias fuga similique exercitationem eligendi minus nulla dolores totam repellat quas corrupti iusto! Molestiae? <a href="#" target="_blank" rel="noopener noreferrer"></a>
+    </footer>
   </body>
 </html>
